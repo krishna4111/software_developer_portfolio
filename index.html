@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Krishnamoorthy K — Full Stack Developer | Node.js, React, TypeScript</title>
+    <meta
+      name="description"
+      content="Portfolio of Krishnamoorthy K, a backend-focused Full Stack Developer in Chennai, India. Specializing in Node.js, TypeScript, React, multi-tenant architectures, Redis/BullMQ queues, and production systems."
+    />
+    <meta name="author" content="Krishnamoorthy K" />
+    <meta name="theme-color" content="#090d12" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Krishnamoorthy K — Full Stack Developer | Node.js, React, TypeScript"
+    />
+    <meta
+      property="og:description"
+      content="Backend-focused Full Stack Developer building multi-tenant APIs, BullMQ pipelines, and idempotent payment systems in production."
+    />
+    <meta property="og:locale" content="en_IN" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary" />
+    <meta
+      name="twitter:title"
+      content="Krishnamoorthy K — Full Stack Developer | Node.js, React, TypeScript"
+    />
+    <meta
+      name="twitter:description"
+      content="Backend-focused Full Stack Developer building multi-tenant APIs, BullMQ pipelines, and idempotent payment systems in production."
+    />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('portfolio-theme');
+          var theme = stored === 'light' || stored === 'dark' ? stored : 'dark';
+          var root = document.documentElement;
+          root.classList.remove('light', 'dark');
+          root.classList.add(theme);
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
