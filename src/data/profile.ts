@@ -27,7 +27,7 @@ export const PROFILE = {
   coreStackLine: 'Node.js · Express · NestJS · Redis · TypeScript · React · Next.js · Redux',
   location: 'Chennai, Tamil Nadu, India',
   email: 'krishnak4111@gmail.com',
-  resumeUrl: '../../public/krishnamoorthy_fullstack.pdf',
+  resumeUrl: '/krishnamoorthy_fullstack.pdf',
   heroPositioning:
     'Backend-focused full stack engineer building multi-tenant APIs, background job pipelines, and idempotent payment systems in production.',
   aboutTitle: 'From Civil Engineering to owning production Node.js backends',
